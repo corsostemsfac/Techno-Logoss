@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<style>
+ :root {
+ --menu-width: 200px; 
+ --menu-bg: #003366; 
+ --btn-bg: #0059b3;
+ --btn-hover: #0073e6; 
+ --page-bg: #e6f2ff; 
+ }
+
+nav#menu {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: var(--menu-width);
+  height: 100vh;
+  background-color: var(--menu-bg);
+  padding: 20px;
+  box-sizing: border-box;
+  color:white;
+}
+
+nav#menu a.btn {
+  display: block;
+  background-color: var(--btn-bg);
+  color: white;
+  padding: 12px;
+  margin: 12px 0;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+body { 
+  margin: 0;
+  background-color: var(--page-bg);
+  font-family: Arial, sans-serif;
+}
+
+main { 
+  margin-left: calc(var(--menu-width) + 30px);
+  padding: 20px;
+} 
+</style>
+
+<meta charset="utf-8">
+<title>Techno Logos</title>
+</head>
+<body>
+
+<nav id="menu" aria-label="Menu laterale">
+ <h2>Menu</h2>
+ <a class="btn" href="index.html">🏠 Home</a>
+ <a class="btn" href="galleria.html">📷 Galleria</a>
+ <a class="btn" href="documenti.html">📁 Documenti</a>
+ <a class="btn" href="VR.html">🤖 VR</a>
+</nav>
+
+<main>
+<h1>Pagina Principale</h1>
+<p> 👋 Benvenuto!
+
+🌍 Esplora il mondo della **Realtà Virtuale** e scopri come questa tecnologia sta cambiando il modo di giocare, imparare e lavorare.
+
+📌 Per iniziare, utilizza il **menu sulla sinistra** e scegli l'argomento che vuoi approfondire. Buona navigazione! 🚀
+</p>
+
+<!-- 🔥 ANTEPRIMA VIDEO FUNZIONANTE -->
+<div style="text-align:center; margin-top:40px;">
+    <a href="https://youtu.be/xwW-1mbemGc?si=0pjkt5q0f-TR0hQS" target="_blank">
+        <img src="https://img.youtube.com/vi/xwW-1mbemGc/maxresdefault.jpg" 
+             alt="Anteprima Video"
+             style="width:560px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.4);">
+    </a>
+    <p style="font-size:20px; font-weight:bold; color:#003366;">
+        🎥 Clicca sull’anteprima per guardare il video
+    </p>
+</div>
+
+</main>
+
+</body>
+</html>
